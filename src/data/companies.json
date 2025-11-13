@@ -1,0 +1,11 @@
+[
+    { "id": 1, "name": "Google", "location": "California", "industry": "Technology" },
+    { "id": 2, "name": "Infosys", "location": "Bangalore", "industry": "IT Services" },
+    { "id": 3, "name": "Amazon", "location": "Seattle", "industry": "E-commerce" },
+    { "id": 4, "name": "TCS", "location": "Mumbai", "industry": "Consulting" },
+    { "id": 5, "name": "Microsoft", "location": "Hyderabad", "industry": "Technology" },
+    { "id": 6, "name": "Accenture", "location": "Pune", "industry": "Consulting" },
+    { "id": 7, "name": "Adobe", "location": "Noida", "industry": "Technology" },
+    { "id": 8, "name": "Wipro", "location": "Chennai", "industry": "IT Services" }
+]
+  
